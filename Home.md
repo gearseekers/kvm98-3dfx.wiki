@@ -3,6 +3,7 @@
 There is a lot to go through that will be covered in the video about this little project. There are a few pre-requisites.
 
 * Modern motherboard that has a PCI slot
+* A compatible PCI 3dfx 3D Accelerator
 * Linux distro that you can install virt-manager on (Ubuntu, Fedora, Manjaro, Arch etc)
 * CPU that supports VT-d/IOMMU and/or PCI/PCIe pass-through
 * Motherboard that allows VT-d/IOMMU to be enabled
@@ -36,7 +37,6 @@ There is a lot to go through that will be covered in the video about this little
 * Biostar B350GT5
 * Biostar X470GTA
 
-
 (this list will be expanded)
 
 ## _Here is a list of known working motherboards_
@@ -44,7 +44,16 @@ There is a lot to go through that will be covered in the video about this little
 
 (this list will be expanded)
 
-If you find any other motherboards please reach out to us so we can add them to this list.
 
+## _PCI 3dfx cards confirmed working_
+* Creative Labs 3D Blaster Voodoo2 12MB
+
+(this list will be expanded)
+
+I am currently testing other PCI Video cards and 3D accelerators too. I will keep this updated with my findings.
+
+If you find any other motherboards or cards please reach out to us so we can add them to this list.
 
 This should also work with any other motherboard that will allow you to use PCIe to PCI converters/risers.
+
+The XML configuration files for virt-manager will be released over the next few days.
