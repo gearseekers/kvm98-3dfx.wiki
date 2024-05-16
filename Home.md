@@ -8,14 +8,14 @@ CPU that supports VT-d and/or PCI/PCIe pass-through
 Motherboard that allows VT-d to be enabled
 
 ## _Here is a list of known motherboards_
-* ****Gigabyte B660M D3H DDR4
-* ****Gigabyte B760M D3H
-* ****ASRock B760M-HDVP
-* ****ASRock H610M-HDVP/D5 R2.0
+* Gigabyte B660M D3H DDR4
+* Gigabyte B760M D3H
+* ASRock B760M-HDVP
+* ASRock H610M-HDVP/D5 R2.0
 (this list will be expanded)
 
 ## _Here is a list of known working motherboards_
-* ****Gigabyte B660M D3H DDR4
+* Gigabyte B660M D3H DDR4
 
 
 If you find any other motherboards please reach out to us so we can add them to this list.
