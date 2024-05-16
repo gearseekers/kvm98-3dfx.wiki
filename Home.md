@@ -9,9 +9,17 @@ Motherboard that allows VT-d to be enabled
 
 ## _Here is a list of known motherboards_
 * Gigabyte B660M D3H DDR4
-* Gigabyte B760M D3H
+* Gigabyte B760M D3H DDR4
 * ASRock B760M-HDVP
 * ASRock H610M-HDVP/D5 R2.0
+* Asus PRO H610M-CT D4-CSM
+* MSI PRO H610M-C EX
+* Asus PRO H610M-C D4-CSM
+* Asus Pro H610M-C-CSM
+* Gigabyte H610M HD3P (rev. 1.0)
+* ASRock B660M-HDVP/D5
+* Asus Pro H610M-CT2 D4-CSM
+* Gigabyte H610M HD3P (rev. 2.0)
 
 (this list will be expanded)
 
