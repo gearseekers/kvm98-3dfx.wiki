@@ -21,6 +21,21 @@ Motherboard that allows VT-d to be enabled
 * ASRock B660M-HDVP/D5
 * Asus Pro H610M-CT2 D4-CSM
 * Gigabyte H610M HD3P (rev. 2.0)
+* Gigabyte B560M
+
+### AMD Boards
+* ECS B450AM4-M
+* Biostar B550GTA
+* Asus Pro B550M-C/CSM
+* MSI B350 TOMAHAWK ARCTIC
+* MSI B350 TOMAHAWK
+* Asus PRIME B350-PLUS
+* MSI B350 PC MATE
+* MSI B350 GAMING PLUS
+* Gigabyte GA-AB350M-D3H
+* Biostar B350GT5
+* Biostar X470GTA
+
 
 (this list will be expanded)
 
