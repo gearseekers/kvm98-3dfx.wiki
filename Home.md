@@ -1,4 +1,4 @@
-# Welcome to the win98-3dfx wiki!
+# Welcome to the kvm-win98-3dfx wiki!
 
 There is a lot to go through that will be covered in the video about this little project. There are a few pre-requisites.
 
