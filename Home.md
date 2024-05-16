@@ -1,11 +1,11 @@
-Welcome to the win98-3dfx wiki!
+# Welcome to the win98-3dfx wiki!
 
 There is a lot to go through that will be covered in the video about this little project. There are a few pre-requisites.
 
-Modern motherboard that has a PCI slot
-Linux distro that you can install virt-manager on (Ubuntu, Fedora, Manjaro, Arch etc)
-CPU that supports VT-d and/or PCI/PCIe pass-through
-Motherboard that allows VT-d to be enabled
+* Modern motherboard that has a PCI slot
+* Linux distro that you can install virt-manager on (Ubuntu, Fedora, Manjaro, Arch etc)
+* CPU that supports VT-d/IOMMU and/or PCI/PCIe pass-through
+* Motherboard that allows VT-d/IOMMU to be enabled
 
 ## _Here is a list of known motherboards_
 ### Intel Boards
