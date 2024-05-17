@@ -18,7 +18,7 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 * CPU that supports VT-d/IOMMU and/or PCI/PCIe pass-through
 * Motherboard that allows VT-d/IOMMU to be enabled
 
-## _Installation_
+## _Required Packages for Installation_
 ### Debian/Ubuntu
 
 #### Install KVM, QEMU and virt-manager
