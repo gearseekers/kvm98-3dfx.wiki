@@ -23,7 +23,9 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 
 #### Install KVM, QEMU and virt-manager
 ``$ sudo apt update
+
 ``$ sudo apt install qemu libvirt-daemon-system libvirt-clients bridge-utils virt-manager ovmf
+
 ``$ sudo dnf install -y libvirt-devel virt-top libguestfs-tools guestfs-tools
 
 #### Enable QEMU/KVM
