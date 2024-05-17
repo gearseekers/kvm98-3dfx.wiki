@@ -7,7 +7,7 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 * Most titles that support Glide, OpenGL & MiniGL
 * Voodoo 2 pass-through
 
-## _What doesn't work?_
+# _What doesn't work?_
 * 2D/3D 3dfx cards are NOT working at this stage
 
 ## _Prerequisites_
