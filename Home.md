@@ -1,8 +1,18 @@
 # Welcome to the kvm98-3dfx wiki!
 
-There is a lot to go through that will be covered in the video about this little project. There are a few pre-requisites.
+There is a lot to go through that will be covered in the video about this little project.
+Check out the channel for updates at [YouTube](https://youtube.com/gearseekers)
 
-* Modern motherboard that has a PCI slot
+# _What works?_
+* Most titles that support Glide, OpenGL & MiniGL
+* Voodoo 2 pass-through
+
+## _What doesn't work?_
+* 2D/3D 3dfx cards are NOT working at this stage
+
+## _Pre-requisites._
+
+* Modern motherboard that has a PCI slot.
 * A compatible PCI 3dfx 3D Accelerator
 * Linux distro that you can install virt-manager on (Ubuntu, Fedora, Manjaro, Arch etc)
 * CPU that supports VT-d/IOMMU and/or PCI/PCIe pass-through
@@ -47,6 +57,10 @@ There is a lot to go through that will be covered in the video about this little
 
 ## _PCI 3dfx cards confirmed working_
 * Creative Labs 3D Blaster Voodoo2 12MB
+
+## _TODO_
+* Install script based on your Linux distro
+* Additional performance tweaks
 
 (this list will be expanded)
 
