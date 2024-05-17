@@ -10,7 +10,7 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 ## _What doesn't work?_
 * 2D/3D 3dfx cards are NOT working at this stage
 
-## _Pre-requisites._
+## _Prerequisites_
 
 * Modern motherboard that has a PCI slot.
 * A compatible PCI 3dfx 3D Accelerator
