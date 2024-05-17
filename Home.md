@@ -50,7 +50,7 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 ### Arch/Manjaro
 
 #### Install KVM, QEMU and virt-manager
-``$ sudo pacman -S virt-manager qemu vde2 ebtables dnsmasq bridge-utils openbsd-netcat
+``$ sudo pacman -S virt-manager qemu vde2 ebtables dnsmasq bridge-utils openbsd-netcat``
 
 #### Enable QEMU/KVM
 ``$ sudo systemctl enable libvirtd.service``
