@@ -18,7 +18,40 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 * CPU that supports VT-d/IOMMU and/or PCI/PCIe pass-through
 * Motherboard that allows VT-d/IOMMU to be enabled
 
-## _Here is a list of known motherboards_
+## _Installation_
+### Debian/Ubuntu
+
+#### Install KVM, QEMU and virt-manager
+``$ sudo apt update
+``$ sudo apt install qemu libvirt-daemon-system libvirt-clients bridge-utils virt-manager ovmf
+``$ sudo dnf install -y libvirt-devel virt-top libguestfs-tools guestfs-tools
+
+#### Enable QEMU/KVM
+``$ sudo systemctl enable libvirtd
+``$ sudo systemctl start libvirtd
+
+#### Add users to libvirt Group
+``$ sudo useradd -g $USER libvirt
+``$ sudo useradd -g $USER libvirt-kvm
+
+### Fedora/Redhat
+#### Install KVM, QEMU and virt-manager
+``$ sudo dnf install -y libvirt-devel virt-top libguestfs-tools guestfs-tools
+
+#### Enable QEMU/KVM
+``$ sudo systemctl enable libvirtd
+``$ sudo systemctl start libvirtd
+
+### Arch/Manjaro
+
+#### Install KVM, QEMU and virt-manager
+``$ sudo pacman -S virt-manager qemu vde2 ebtables dnsmasq bridge-utils openbsd-netcat
+
+#### Enable QEMU/KVM
+``$ sudo systemctl enable libvirtd.service
+``$ sudo systemctl start libvirtd.service
+
+## _Known/Possibly Compatible Motherboards_
 ### Intel Boards
 * Gigabyte B660M D3H DDR4
 * Gigabyte B760M D3H DDR4
@@ -49,7 +82,7 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 
 (this list will be expanded)
 
-## _Here is a list of known working motherboards_
+## _Known Working Motherboards_
 * Gigabyte B660M D3H DDR4
 
 (this list will be expanded)
