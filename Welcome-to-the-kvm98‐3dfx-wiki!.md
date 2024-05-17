@@ -1,5 +1,3 @@
-# Welcome to the kvm98-3dfx wiki!
-
 There is a lot to go through that will be covered in the video about this little project.
 Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 
