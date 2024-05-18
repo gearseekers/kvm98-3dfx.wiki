@@ -30,7 +30,13 @@
 (this list will be expanded)
 
 ## _Known Working Motherboards_
+
+### Intel Boards
 * Gigabyte B660M D3H DDR4
+
+### AMD Boards
+* (none tested)
+
 
 (this list will be expanded)
 
