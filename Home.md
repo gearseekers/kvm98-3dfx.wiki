@@ -11,6 +11,8 @@ Check out the channel for updates on [YouTube](https://youtube.com/gearseekers)
 * 2D/3D 3dfx cards are NOT working at this stage
 
 
+# _Current Plans & Updates_
+
 I am currently testing other PCI Video cards and 3D accelerators too. I will keep this updated with my findings.
 
 If you find any other motherboards or cards please reach out to us so we can add them to this list.
