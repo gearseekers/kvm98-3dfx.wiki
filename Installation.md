@@ -43,7 +43,7 @@ Download a release from Github and follow the instructions for that release. Cur
 * Clone/Download kvm98-3dfx.xml from the repo.
 * I found a quirk with libvirtd & QEMU on Ubuntu you will need to run the following from the cloned directory if not already present
 
-`sudo cat qemuconf >> /etc/qemu/qemu.conf`
+`sudo cat qemuconf >> /etc/libvirt/qemu.conf`
 
 
 * Create Blank VM in virt-manager.
