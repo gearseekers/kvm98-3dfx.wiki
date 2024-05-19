@@ -42,6 +42,7 @@ Download a release from Github and follow the instructions for that release. Cur
 * Clone/Download kvm98-3dfx.zip from the repo and extract it to an accessible directory.
 * Clone/Download kvm98-3dfx.xml from the repo.
 * We found a quirk with libvirtd & QEMU on Ubuntu you will need to add the following to
+
 `/etc/qemu/qemu.conf`
 
 `user = "root"`
